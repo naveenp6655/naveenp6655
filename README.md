@@ -2,7 +2,7 @@
 
 # 👋 Hello,   I'm Naveen P
 
-### 🚀 Flutter Developer | Full-Stack Developer | UI/UX Designer
+### 🚀 Flutter Developer | Full-Stack Developer | UI/UX Designer |       |
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=FFDA14&center=true&vCenter=true&width=650&lines=Flutter+Developer;Full-Stack+Developer;UI%2FUX+Designer;Building+Beautiful+Mobile+Apps;Always+Learning+New+Technologies" />
 
