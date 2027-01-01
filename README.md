@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/naveenp6655/naveenp6655/main/banner.gif" width="100%" alt="Naveen P - Flutter, Full-Stack, UI/UX"/>
+<img src="https://raw.githubusercontent.com/naveenp6655/naveenp6655/main/banner.gif" width="70%" alt="Naveen P - Flutter, Full-Stack, UI/UX"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&lines=I+design+it.+Then+I+build+it.;Flutter+apps+with+clean+UI;Web+apps+with+scalable+architecture;Exploring+AI+%26+Cloud" alt="I design it, then I build it"/>
 
